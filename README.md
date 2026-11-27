@@ -1,7 +1,7 @@
 # Stablecoin Checkout Webhook & Idempotent Fulfillment Patterns (EVM / USDC)
 
 Reference patterns for connecting on-chain ERC-20 stablecoin payments to real merchant order fulfillment without double-delivering goods or trusting browser-submitted amounts.
-
+[简体中文](README.zh-CN.md)
 ## Why "Just Watch a Wallet Address" Breaks in Production
 Accepting USDC in a demo is easy. Running a real merchant checkout breaks in four predictable places:
 1. **Client-side price tampering**: Never trust an amount passed from the browser. The browser should only submit a product identifier; the merchant backend locks the exact asset, network, quote expiry, and amount.
